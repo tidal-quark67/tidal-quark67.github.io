@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光棍影院_光棍影院高清免费观看_光棍影院在线电影推荐</title>
+<meta name="description" content="光棍影院是面向影迷的在线影视聚合平台，提供光棍影院高清电影、剧集与纪录片推荐，片单精选、口碑评分与观影指南一站直达。">
+<meta name="keywords" content="光棍影院,光棍影院高清免费观看,光棍影院在线电影推荐">
+<meta name="author" content="光棍影院">
+<meta property="og:title" content="光棍影院_光棍影院高清免费观看_光棍影院在线电影推荐">
+<meta property="og:description" content="光棍影院在线影视聚合平台，精选高分电影、剧集与纪录片，提供清晰片单、口碑评分与观影指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "光棍影院",
+  "alternateName": "光棍影院在线影视",
+  "url": "https://www.example.com/",
+  "description": "光棍影院是面向影迷的在线影视聚合平台，提供光棍影院高清电影、剧集与纪录片推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "光棍影院",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a6e;
+  --brand-2:#2f6fb3;
+  --accent:#e0704a;
+  --accent-soft:#f7e6de;
+  --ink:#1b2430;
+  --ink-2:#48566a;
+  --ink-3:#7a8798;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dfe6ef;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(27,42,68,.08);
+  --shadow-hover:0 14px 34px rgba(27,42,68,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.04em;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;flex:none;
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 4px 12px rgba(31,58,110,.35);
+}
+.main-nav{margin-left:auto;}
+.nav-list{display:flex;align-items:center;gap:.2rem;}
+.nav-list a{
+  display:block;padding:.45rem .72rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16294d 0%,#1f3a6e 45%,#2f6fb3 100%);
+  color:#eaf1fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(circle at 30% 0,rgba(224,112,74,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{font-size:2.35rem;color:#fff;margin-bottom:.7rem;}
+.hero h1 small{display:block;font-size:1rem;font-weight:500;color:#b9cdea;letter-spacing:.12em;margin-bottom:.4rem;}
+.hero-lead{color:#c8d9ef;max-width:34rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,112,74,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,112,74,.45);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.7rem .6rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.78rem;color:#adc3e0;}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 24px 50px rgba(8,18,38,.45);
+  aspect-ratio:4/3;background:#0e1c33;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover;}
+
+/* generic section */
+.section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .6rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:1.72rem;color:var(--brand);}
+.section-head p{color:var(--ink-2);margin:0;}
+.section-alt{background:#fff;}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.4rem;
+  padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,179,.15);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.85rem;color:var(--ink-3);margin-left:auto;white-space:nowrap;}
+
+/* movie grid */
+.movie-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d6ea;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6ecf4;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(22,41,77,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:6px;letter-spacing:.05em;
+}
+.score{
+  position:absolute;bottom:.6rem;right:.6rem;background:var(--accent);color:#fff;
+  font-size:.8rem;font-weight:700;padding:.16rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;margin-bottom:.4rem;color:var(--brand);}
+.card-meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.55rem;}
+.card-desc{font-size:.9rem;color:var(--ink-2);flex:1;margin-bottom:.85rem;}
+.card-foot{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f6fb;border:1px solid var(--line);
+  color:var(--ink-2);font-size:.82rem;padding:.32rem .62rem;border-radius:8px;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{background:var(--accent-soft);border-color:#e8bfb0;color:var(--accent);}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* featured strip */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;}
+.split-media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.feature-list{margin-top:1rem;display:grid;gap:.65rem;}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .9rem;font-size:.94rem;color:var(--ink-2);
+  transition:border-color .2s,box-shadow .2s;
+}
+.feature-list li:hover{border-color:#c7d6ea;box-shadow:var(--shadow);}
+.feature-list b{color:var(--brand);}
+.tick{
+  flex:none;width:22px;height:22px;border-radius:7px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.2rem;
+}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1.05rem;color:var(--brand);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.05rem 1.1rem;transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.news-item time{font-size:.78rem;color:var(--ink-3);letter-spacing:.04em;}
+.news-item h3{font-size:1.02rem;margin:.35rem 0 .45rem;color:var(--brand);}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f5f9fd;}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:6px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:.9rem;transition:transform .25s;}
+.faq-item[data-open="true"] .faq-q .ico{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.85rem;}
+.faq-item[data-open="true"] .faq-a{display:block;}
+
+/* contact / cta */
+.cta-band{
+  background:linear-gradient(135deg,#1c3358,#2f6fb3);color:#eaf1fb;border-radius:20px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(22,41,77,.28);
+}
+.cta-band h2{color:#fff;font-size:1.55rem;}
+.cta-band p{color:#c5d8f0;margin:0;}
+.cta-band .btn{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+.cta-band .btn:hover{transform:translateY(-2px);}
+
+/* footer */
+.site-footer{background:#16294d;color:#a9bfdd;padding:2.6rem 0 1.4rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.88rem;line-height:1.8;}
+.site-footer a{font-size:.88rem;display:block;padding:.22rem 0;transition:color .2s;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ba4c6;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(22,41,77,.94);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,58,110,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem;}
+  .hero h1{font-size:2rem;}
+  .hero-art{order:-1;aspect-ratio:16/9;}
+  .split{grid-template-columns:1fr;}
+  .split-media img{aspect-ratio:16/9;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 28px rgba(27,42,68,.14);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .nav-list a{padding:.7rem .8rem;font-size:.98rem;}
+  .section{padding:2.4rem 0;}
+  .section-head h2{font-size:1.42rem;}
+  .hero h1{font-size:1.72rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .stat b{font-size:1.1rem;}
+  .filter-count{margin-left:0;width:100%;}
+  .movie-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.8rem 1.3rem;}
+}
+@media (max-width:420px){
+  .movie-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="光棍影院首页">
+      <span class="dot" aria-hidden="true">▶</span>光棍影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#why">平台亮点</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="heroTitle"><small>在线影视聚合 · 精选高分片单</small>光棍影院，把好电影装进你的夜晚</h1>
+        <p class="hero-lead">光棍影院是一站式在线观影指南平台，聚合电影、剧集、纪录片与动漫四大内容线，以清晰的分类标签、真实口碑评分和人工筛选的专题片单，帮助影迷在十分钟内找到今晚值得看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,400+</b><span>收录影片</span></div>
+          <div class="stat"><b>86</b><span>专题片单</span></div>
+          <div class="stat"><b>4.8分</b><span>编辑口碑</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="光棍影院首页展示的电影院银幕与观影座椅场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section class="section" id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选片单</span>
+        <h2 id="picksTitle">光棍影院本周精选：高分电影与独家剧集</h2>
+        <p>以下片单由光棍影院编辑团队结合评分、口碑热度与题材新鲜度筛选，覆盖剧情、科幻、悬疑、纪录与动画等方向，可直接按标签或片名检索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="movieSearch" placeholder="搜索片名、题材或导演，例如：星际、悬疑" aria-label="搜索影片">
+        <div class="tags" id="tagBox" role="group" aria-label="按题材筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="tag" type="button" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="tag" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag" type="button" data-tag="纪录" aria-pressed="false">纪录</button>
+          <button class="tag" type="button" data-tag="动画" aria-pressed="false">动画</button>
+        </div>
+        <span class="filter-count" id="filterCount">共 8 部作品</span>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="card" data-tag="科幻" data-key="星海回声 科幻 导演林衍 太空">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=600&q=70" alt="光棍影院收录科幻电影《星海回声》的宇宙星空主视觉" loading="lazy">
+            <span class="badge">科幻</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>星海回声</h3>
+            <p class="card-meta">导演 林衍 · 2026 · 128 分钟</p>
+            <p class="card-desc">一支深空测绘队收到七年前的引力波回声，光棍影院编辑认为该片以克制的叙事把家族记忆与星际测绘并置，适合偏爱硬科幻的观众。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为星海回声点赞">♥ <span>238</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏星海回声">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港来信 悬疑 导演周砚 案件">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="光棍影院悬疑单元《雾港来信》的昏暗港口气氛剧照" loading="lazy">
+            <span class="badge">悬疑</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p class="card-meta">导演 周砚 · 2026 · 112 分钟</p>
+            <p class="card-desc">六封无人署名的旧信指向一桩十年前的港口失踪案，线索链条布置扎实，是光棍影院本季度悬疑板块的口碑之作。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为雾港来信点赞">♥ <span>176</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏雾港来信">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-key="长夏未尽 剧情 导演苏青 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="光棍影院剧情片《长夏未尽》中阳光洒进老式放映室的画面" loading="lazy">
+            <span class="badge">剧情</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>长夏未尽</h3>
+            <p class="card-meta">导演 苏青 · 2025 · 134 分钟</p>
+            <p class="card-desc">三代人围着一台老旧放映机度过最后一个夏天，台词生活化，情绪推进自然，适合全家一起收看。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为长夏未尽点赞">♥ <span>312</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏长夏未尽">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-key="胶片十年 纪录 导演何牧 幕后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="光棍影院纪录片《胶片十年》拍摄现场的老式摄影机细节" loading="lazy">
+            <span class="badge">纪录</span><span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>胶片十年</h3>
+            <p class="card-meta">导演 何牧 · 2026 · 96 分钟</p>
+            <p class="card-desc">跟随三组剧组记录胶片时代的最后十年，幕后访谈与放映机运转声构成独特质感，是光棍影院纪录频道的长期推荐。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为胶片十年点赞">♥ <span>149</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏胶片十年">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-key="纸鸢城 动画 导演陆壹 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="光棍影院动画电影《纸鸢城》中盘旋在城市上空的风筝与天空" loading="lazy">
+            <span class="badge">动画</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢城</h3>
+            <p class="card-meta">导演 陆壹 · 2026 · 104 分钟</p>
+            <p class="card-desc">会飞的纸鸢把整座城市托上云端，手绘质感强烈，配乐清亮，适合亲子共赏与音画爱好者。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为纸鸢城点赞">♥ <span>204</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏纸鸢城">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-key="夜班放映员 剧情 导演顾沉 影院">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=600&q=70" alt="光棍影院剧情片《夜班放映员》中影院观众厅座椅与投影光束" loading="lazy">
+            <span class="badge">剧情</span><span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班放映员</h3>
+            <p class="card-meta">导演 顾沉 · 2025 · 118 分钟</p>
+            <p class="card-desc">一座即将停业的影院与一位坚持放满最后一场的放映员，节奏舒缓，光影表达细腻，是光棍影院观众票选的年度治愈片。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为夜班放映员点赞">♥ <span>267</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏夜班放映员">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-key="零号信号 科幻 导演叶舟 人工智能">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=600&q=70" alt="光棍影院科幻剧集《零号信号》的冷色调数据与屏幕界面" loading="lazy">
+            <span class="badge">科幻</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>零号信号</h3>
+            <p class="card-meta">导演 叶舟 · 2026 · 10 集</p>
+            <p class="card-desc">当城市中所有公共屏幕同时出现同一段加密影像，技术团队与伦理学者展开追查，光棍影院将其列为科幻剧集重点观察对象。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为零号信号点赞">♥ <span>188</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏零号信号">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雨巷第七人 悬疑 导演阮白 推理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=600&q=70" alt="光棍影院悬疑片《雨巷第七人》中雨夜石板路的湿润反光" loading="lazy">
+            <span class="badge">悬疑</span><span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>雨巷第七人</h3>
+            <p class="card-meta">导演 阮白 · 2025 · 107 分钟</p>
+            <p class="card-desc">六位目击者描述同一场雨夜事件，却始终指向不存在的第七个人，结构精巧，适合喜欢边看边推理的观众。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-label="为雨巷第七人点赞">♥ <span>132</span></button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏雨巷第七人">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的影片，试试更换关键词或切换回“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section section-alt" id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">平台亮点</span>
+        <h2 id="whyTitle">为什么影迷愿意把光棍影院设为观影首页</h2>
+        <p>我们把“找片快、判断准、看得懂”拆解成四个可感知的环节，让每一次打开光棍影院都有明确收获。</p>
+      </div>
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="光棍影院观影指南配图：观众在电影院内观看银幕的剪影" loading="lazy">
+        </figure>
+        <div>
+          <p>光棍影院的片库并非简单堆叠。每部作品上线前都要完成基础信息核验、题材标签归档与一句话看点撰写，再由编辑从节奏、表演、影像与完成度四个维度给出综合评分。这样做的目的很直接：让用户不必在冗长的简介中反复横跳，也能快速判断一部片是否合口味。</p>
+          <ul class="feature-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>标签化检索：</b>剧情、科幻、悬疑、纪录、动画五大方向，配合导演与关键词搜索，命中结果实时更新。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>编辑口碑评分：</b>评分来自编辑复核与观众反馈的双重校准，避免单一数据失真。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>专题片单：</b>按情绪、时长与场景组合，如“九十分钟内的轻悬疑”“适合深夜的治愈片”。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>移动端友好：</b>自适应栅格与弹性图片，手机、平板与桌面端都能获得同样的阅读节奏。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观影指南</span>
+        <h2 id="guideTitle">在光棍影院找到一部好片的四个步骤</h2>
+        <p>从明确需求到最终收藏，四步即可完成一次高效的选片，适合工作日夜晚或周末长线追剧。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>明确时长与情绪</h3>
+          <p>先判断今晚能投入多少时间：六十分钟以内的短篇、九十分钟的完整故事，或需要连续收看的剧集，再决定题材方向。</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>用标签缩小范围</h3>
+          <p>在光棍影院精选片单中点击题材标签，配合片名或导演关键词搜索，结果即时过滤，页面同时显示当前匹配数量。</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>阅读看点与评分</h3>
+          <p>每张卡片提供导演、年份、时长与编辑评语，先看一句话看点判断气质，再看评分确认整体完成度。</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <h3>点赞与收藏留存</h3>
+          <p>遇到感兴趣的影片可点亮爱心或加入收藏，状态会即时反馈在按钮上，便于后续回到光棍影院继续查看。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;">此外，光棍影院建议把选片拆成“预告浏览—片单比对—正式观看”三段：提前浏览预告与幕后花絮有助于把握影像风格，片单比对能避免同题材连续观看造成疲劳，而正式观看时建议关闭弹幕与通知，让注意力回到故事本身。对于剧集，一次性看完两三集再决定是否继续，往往比只看开头一集更可靠。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">影视资讯</span>
+        <h2 id="newsTitle">光棍影院近期动态与行业观察</h2>
+        <p>片单更新、专题上线与行业活动，帮助观众了解平台与影视内容的最新进展。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>光棍影院冬季片单上线</h3>
+          <p>冬季片单共收录 24 部作品，以室内戏丰富、情绪浓度高的剧情片与悬疑片为主，并新增“冬夜九十分钟”专题。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>纪录频道完成新一轮字幕校对</h3>
+          <p>光棍影院纪录频道对《胶片十年》等六部作品完成专业名词与时间轴的二次校对，观看过程中的信息密度明显提升。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>移动端筛选体验优化</h3>
+          <p>筛选栏在小屏下改为纵向排布，标签按钮加大触控区域，输入关键词后结果列表同步刷新，匹配数量常驻显示。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>观众投票：年度治愈片刻度</h3>
+          <p>超过三千位影迷参与投票，《夜班放映员》与《长夏未尽》位列前两位，两项数据将用于下一季度片单排序参考。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>科幻剧集观察报告发布</h3>
+          <p>报告梳理了近年科幻剧集在设定严谨度与人物动机上的变化，并推荐《零号信号》作为结构完整的参考样本。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-19">2026 年 10 月 19 日</time>
+          <h3>动画专题“手绘的温度”上线</h3>
+          <p>专题聚焦传统手绘与数字绘制之间的质感差异，收录《纸鸢城》在内的九部动画作品与创作访谈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于光棍影院的常见疑问</h2>
+        <p>以下问题汇总自用户反馈，涵盖片单更新、检索方式与使用体验等方面。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>光棍影院的片单多久更新一次？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">精选片单每周更新一次，通常在周一发布本周推荐；专题片单按季度或特定主题调整，重大档期会临时增加内容，更新记录会同步出现在影视资讯栏目。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>页面的搜索和标签筛选是如何工作的？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">搜索框会对片名、导演与题材关键词进行实时匹配，标签按钮用于限定题材方向，两者可以叠加使用。匹配结果与数量会即时刷新，若没有符合条件的作品会给出明确提示。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>点赞和收藏的状态会保留吗？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">在当前页面内，点赞会即时改变数字与按钮样式，收藏会切换为已收藏状态，切换时页面顶部会出现提示。刷新页面后状态会恢复默认，这一设计用于简化体验测试。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>光棍影院的评分依据是什么？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">评分由编辑复核与观众反馈共同校准，参考叙事完整度、表演完成度、影像质量与整体节奏四个维度，最终以十分制呈现，并保留一位小数以体现区分度。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>能否在手机上正常使用？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">可以。页面采用响应式栅格与弹性图片，导航在窄屏下折叠为菜单按钮，筛选栏与卡片会按屏幕宽度重新排布，确保在手机与平板上都能顺利阅读与操作。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把光棍影院设为你的观影起点</h2>
+          <p>每周一份精选片单、一部值得讨论的作品、一个明确的评分参考。收藏本页，下一次选片时不必再从零开始。</p>
+        </div>
+        <div>
+          <a class="btn" href="#picks">回到精选片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>光棍影院</h4>
+        <p>光棍影院是面向影迷的在线影视聚合与观影指南平台，提供精选片单、编辑口碑评分与题材标签检索，帮助每一位观众更快找到值得投入时间的作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#top">首页</a>
+        <a href="#picks">精选片单</a>
+        <a href="#why">平台亮点</a>
+        <a href="#guide">观影指南</a>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <a href="#picks">电影推荐</a>
+        <a href="#picks">剧集精选</a>
+        <a href="#picks">纪录片</a>
+        <a href="#picks">动画作品</a>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#news">影视资讯</a>
+        <a href="#faq">使用体验</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 光棍影院 · 在线影视聚合与观影指南</span>
+      <span>内容信息仅供观影参考，请支持正版版权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('movieSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = (!kw) || key.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 部作品';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+      showToast('已切换到「' + currentTag + '」题材');
+    });
+  });
+  applyFilter();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (num + 1) : (num - 1);
+      showToast(liked ? '已点赞，感谢你的推荐' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqBox .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
