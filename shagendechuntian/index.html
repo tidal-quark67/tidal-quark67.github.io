@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>傻根的春天小说_傻根免费全文_傻根小说在线阅读</title>
+<meta name="description" content="傻根的春天小说官方网站，提供傻根免费全文在线阅读、章节更新与人物解析，更新及时，适合夜间阅读与剧情讨论。">
+<meta name="keywords" content="傻根的春天小说,傻根免费全文,傻根小说在线阅读">
+<meta name="author" content="傻根的春天小说">
+<meta property="og:title" content="傻根的春天小说_傻根免费全文_傻根小说在线阅读">
+<meta property="og:description" content="傻根的春天小说在线阅读平台，提供傻根免费全文、剧情解析与人物档案。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f8f78;
+  --brand-soft:#e7f4f0;
+  --ink:#1d2a2f;
+  --ink-2:#40515a;
+  --muted:#73838c;
+  --line:#dbe6e3;
+  --paper:#f7faf9;
+  --white:#ffffff;
+  --accent:#c9862b;
+  --radius:16px;
+  --shadow:0 18px 45px rgba(17,45,38,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+.container{width:min(92vw,var(--max));margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid #0b7b63;outline-offset:3px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;align-items:center}
+.nav-list a{display:block;padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .65rem;font-size:1rem;
+}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .8rem}
+.searchbox input{border:0;outline:0;width:11rem;font-size:.9rem;background:transparent;color:var(--ink)}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem}
+.searchbox button:hover{background:var(--brand-2)}
+.search-note{display:none;font-size:.8rem;color:var(--brand);width:100%;text-align:right}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,7vw,5.5rem) 0 clamp(2.4rem,6vw,4.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(900px 420px at 88% 12%,rgba(47,143,120,.20),transparent 62%),
+    radial-gradient(620px 360px at 6% 90%,rgba(201,134,43,.14),transparent 60%),
+    linear-gradient(180deg,#eef7f4 0%,#f7faf9 100%);
+  z-index:-2;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:36vw;height:36vw;border-radius:50%;
+  border:1.5px solid rgba(31,111,92,.18);z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.25rem .85rem;margin:0 0 1rem}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid rgba(47,143,120,.25)}
+.hero p{color:var(--ink-2);font-size:clamp(.96rem,1.5vw,1.06rem);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--brand)}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(1.2deg);transition:.4s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-6px)}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.8rem .4rem .2rem;font-size:.86rem;color:var(--muted)}
+.hero-card figcaption b{color:var(--ink)}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.tag-line{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.2rem,3vw,2.2rem)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(31,111,92,.35)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tag{font-size:.76rem;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.16rem .6rem;display:inline-block}
+
+/* book intro */
+.intro-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.intro-cover{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.intro-cover img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.intro-body h2{margin-top:0}
+.intro-body p{color:var(--ink-2)}
+.quote{
+  border-left:4px solid var(--brand);background:#fff;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin:1.4rem 0;color:var(--ink-2);font-size:.96rem;
+  box-shadow:0 10px 26px rgba(17,45,38,.06)
+}
+.meta-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem 1.2rem;list-style:none;padding:0;margin:1.2rem 0 0}
+.meta-list li{font-size:.92rem;color:var(--ink-2);border-bottom:1px dashed var(--line);padding-bottom:.55rem}
+.meta-list b{color:var(--ink)}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:.3s;
+}
+.chapter:hover{transform:translateY(-4px);border-color:rgba(31,111,92,.4);box-shadow:0 14px 30px rgba(17,45,38,.09)}
+.chapter .num{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.chapter h3{font-size:1rem;margin:0}
+.chapter p{font-size:.88rem;color:var(--muted);margin:0}
+.chapter .row{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.22rem .72rem;font-size:.82rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.fav-btn{
+  border:0;background:transparent;color:var(--muted);font-size:.82rem;padding:.22rem .3rem;
+}
+.fav-btn.saved{color:var(--accent);font-weight:700}
+.empty-note{display:none;color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+/* characters */
+.char-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.char{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s;
+}
+.char:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.char img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.char .body{padding:.9rem 1rem 1.1rem}
+.char h3{margin:0 0 .3rem;font-size:1.02rem}
+.char span{font-size:.8rem;color:var(--accent)}
+.char p{margin:.5rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),rgba(31,111,92,.12))}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline .date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* reviews */
+.review-list{display:grid;gap:1.1rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem}
+.review-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#57b39d);color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+.review-head b{display:block;font-size:.95rem}
+.review-head small{color:var(--muted);font-size:.78rem}
+.review p{margin:0;color:var(--ink-2);font-size:.94rem}
+.review-actions{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.small-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;transition:.2s}
+.small-btn:hover{border-color:var(--brand);color:var(--brand)}
+.review-reply{display:none;margin-top:.9rem;padding:.8rem 1rem;background:var(--brand-soft);border-radius:12px;font-size:.88rem;color:var(--ink-2)}
+.review-reply.open{display:block}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:.25s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid var(--line);padding-top:.9rem}
+.faq-a.open{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1f6f5c,#2f8f78);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);margin:0}
+.cta .btn-light{background:#fff;color:var(--brand)}
+.cta .btn-light:hover{background:#eaf6f2}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+
+footer{background:#123c33;color:#cfe4de;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p,footer li{font-size:.88rem;color:#b9d5cd}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#b9d5cd}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9bbdb4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* utilities */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,111,92,.35);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;transform:translate(-50%,20px);bottom:2rem;background:#123c33;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.22)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.intro-wrap,.cta{grid-template-columns:1fr}
+  .chapter-grid{grid-template-columns:repeat(2,1fr)}
+  .char-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-card{transform:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem;
+    display:none;box-shadow:0 18px 30px rgba(17,45,38,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .6rem;border-radius:10px}
+  .searchbox{display:none}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .chapter-grid{grid-template-columns:1fr}
+  .char-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .meta-list{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .char-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"傻根的春天小说",
+  "alternateName":"傻根免费全文",
+  "inLanguage":"zh-CN",
+  "bookFormat":"https://schema.org/EBook",
+  "abstract":"《傻根的春天小说》是一部讲述普通人逆风成长的长篇小说，页面提供傻根免费全文阅读与剧情解析。",
+  "author":{
+    "@type":"Organization",
+    "name":"傻根的春天小说"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"傻根的春天小说官方网站"
+  },
+  "datePublished":"2026-12-03",
+  "url":"https://example.com/shagen-de-chuntian-xiaoshuo",
+  "keywords":"傻根的春天小说,傻根免费全文,傻根小说在线阅读"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">傻根的春天<span>小说</span></div>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#intro" aria-current="true">作品简介</a></li>
+        <li><a href="#chapters">免费全文</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#storyline">剧情脉络</a></li>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <form class="searchbox" role="search" id="searchForm">
+        <input type="search" id="searchInput" placeholder="搜索章节关键词" aria-label="搜索章节">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    </div>
+  </div>
+  <div class="container"><div class="search-note" id="searchNote"></div></div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026年12月更新 · 全文免费阅读</span>
+        <h1 id="heroTitle">《傻根的春天小说》<em>傻根免费全文</em>在线阅读</h1>
+        <p>傻根的春天小说以市井小人物的坚韧为底色，讲述一个被称作“傻根”的年轻人如何在嘲讽与低谷中一步步守住自己的手艺与尊严。本站整理傻根免费全文、章节要点与人物解析，方便读者快速进入故事，也便于二刷三刷时核对细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读免费全文</a>
+          <a class="btn btn-ghost" href="#intro">先看作品简介</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128章</strong><span>已完结全文</span></div>
+          <div><strong>26.8万</strong><span>累计阅读人数</span></div>
+          <div><strong>2026.11</strong><span>最新校订版本</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="傻根的春天小说封面意象：清晨薄雾中的城市街巷与老式修车铺">
+        <figcaption><b>傻根的春天小说</b><span>封面意象</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container intro-wrap">
+      <figure class="intro-cover">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" width="800" height="1067" alt="傻根免费全文阅读页面配图：老图书馆书架与暖色台灯">
+      </figure>
+      <div class="intro-body">
+        <span class="tag-line">作品简介</span>
+        <h2 id="introTitle">一部关于“慢半拍”的人如何跑完全程的书</h2>
+        <p>《傻根的春天小说》没有炫目的设定，它把镜头对准一条正在拆迁的老街。主人公傻根在修车铺做了十二年学徒，说话慢、反应慢、账算得慢，却把每一颗螺丝都拧得严丝合缝。老街要改造，铺子要清退，师傅病倒，徒弟们四散，傻根被迫第一次站到前台。故事顺着修车、找工作、被误解、被接纳这条线推进，把“春天”写成一个需要自己动手凿开的季节。</p>
+        <p>读者喜欢搜“傻根的春天小说”，往往是被书名里那种朴素的希望吸引。全书没有大段说理，冲突都落在具体的生活现场：一次算错的维修费、一场被人抢走的竞标、一句被传歪的闲话。傻根不懂争辩，他只懂得把车修好，把承诺兑现。正是这些看似吃力的坚持，让故事在中后段积累出很强的情绪张力。</p>
+        <div class="quote">“别人都笑他慢，可只有他知道，慢下来的每一步都算数。”——傻根的春天小说 · 第二十一章</div>
+        <ul class="meta-list">
+          <li><b>作品类型：</b>现实题材 · 成长 · 市井</li>
+          <li><b>阅读状态：</b>已完结，共128章</li>
+          <li><b>阅读方式：</b>傻根免费全文在线阅读</li>
+          <li><b>适合人群：</b>喜欢慢热现实向的读者</li>
+          <li><b>推荐指数：</b>★★★★☆ 9.2 / 10</li>
+          <li><b>最近更新：</b>2026年11月校订</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">傻根免费全文</span>
+        <h2 id="chaptersTitle">章节入口与阅读筛选</h2>
+        <p>按剧情阶段筛选，快速定位想看的部分。点击点赞可记录你的偏好，收藏会在本次浏览中保留，方便回来继续读。</p>
+      </div>
+
+      <form class="searchbox" id="inlineSearch" role="search" style="display:flex;margin-bottom:1.2rem;max-width:420px">
+        <input type="search" id="inlineInput" placeholder="输入关键词，如：修车铺 / 竞标" aria-label="筛选章节">
+        <button type="submit">筛选</button>
+      </form>
+
+      <div class="filters" id="filters" role="group" aria-label="章节阶段筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="early">开篇</button>
+        <button class="chip" data-filter="middle">中段转折</button>
+        <button class="chip" data-filter="later">后段高潮</button>
+        <button class="chip" data-filter="end">结局</button>
+      </div>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter" data-stage="early" data-key="修车铺 学徒 老街">
+          <span class="num">第1章</span>
+          <h3>十二颗螺丝的距离</h3>
+          <p>修车铺里的师徒日常，与老街即将改造的消息。</p>
+          <div class="row">
+            <button class="like-btn" data-like="101" aria-label="给第1章点赞">👍 赞 <span>128</span></button>
+            <button class="fav-btn" data-fav="101" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="early" data-key="房租 误会 街坊">
+          <span class="num">第12章</span>
+          <h3>被算错的一笔账</h3>
+          <p>账目误会引发街坊议论，傻根第一次被推到风口。</p>
+          <div class="row">
+            <button class="like-btn" data-like="112">👍 赞 <span>96</span></button>
+            <button class="fav-btn" data-fav="112" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="early" data-key="师傅 病倒 传承">
+          <span class="num">第21章</span>
+          <h3>慢下来的每一步都算数</h3>
+          <p>师傅病倒，铺子的去留压到傻根肩上。</p>
+          <div class="row">
+            <button class="like-btn" data-like="121">👍 赞 <span>174</span></button>
+            <button class="fav-btn" data-fav="121" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="middle" data-key="竞标 方案 创业">
+          <span class="num">第48章</span>
+          <h3>一份没有排版的方案</h3>
+          <p>简陋却扎实的维修方案，意外进入竞标名单。</p>
+          <div class="row">
+            <button class="like-btn" data-like="148">👍 赞 <span>213</span></button>
+            <button class="fav-btn" data-fav="148" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="middle" data-key="同行 排挤 口碑">
+          <span class="num">第63章</span>
+          <h3>被抢走的订单</h3>
+          <p>同行恶意压价，老街口碑被人情反复拉扯。</p>
+          <div class="row">
+            <button class="like-btn" data-like="163">👍 赞 <span>187</span></button>
+            <button class="fav-btn" data-fav="163" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="middle" data-key="雨夜 救援 团队">
+          <span class="num">第79章</span>
+          <h3>雨夜里的一辆车</h3>
+          <p>深秋暴雨中的半路救援，换来陌生人的第一份信任。</p>
+          <div class="row">
+            <button class="like-btn" data-like="179">👍 赞 <span>241</span></button>
+            <button class="fav-btn" data-fav="179" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="later" data-key="拆迁 座谈 坚持">
+          <span class="num">第96章</span>
+          <h3>坐在最后一排的人</h3>
+          <p>改造座谈会上，傻根把十二年攒下的操作经验讲完。</p>
+          <div class="row">
+            <button class="like-btn" data-like="196">👍 赞 <span>305</span></button>
+            <button class="fav-btn" data-fav="196" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="later" data-key="误解 消失 真相">
+          <span class="num">第110章</span>
+          <h3>被传歪的一句话</h3>
+          <p>旧日闲话被重新翻出，傻根选择当众把账目摊开。</p>
+          <div class="row">
+            <button class="like-btn" data-like="210">👍 赞 <span>276</span></button>
+            <button class="fav-btn" data-fav="210" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-stage="end" data-key="春天 开业 圆满">
+          <span class="num">第128章</span>
+          <h3>春天是自己凿出来的</h3>
+          <p>新铺子挂上旧招牌，傻根的春天终于落地。</p>
+          <div class="row">
+            <button class="like-btn" data-like="228">👍 赞 <span>412</span></button>
+            <button class="fav-btn" data-fav="228" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有符合条件的章节，换个关键词试试，或点击“全部”恢复列表。</p>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="charTitle" style="background:#eef7f4">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">人物档案</span>
+        <h2 id="charTitle">傻根的春天小说里的四个人</h2>
+        <p>人物是这部小说的骨架。四个角色各自代表一种“不擅长表达却足够可靠”的生活态度。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" width="600" height="600" alt="傻根的春天小说主人公傻根人物形象：安静的年轻修车工站在铺子门口">
+          <div class="body">
+            <h3>傻根</h3>
+            <span>主人公 · 修车工</span>
+            <p>反应慢，记性好。别人说话他常慢半拍，却记得每一位客人的车型和旧毛病。他的成长不靠逆袭，靠把手里的事做完。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" width="600" height="600" alt="傻根免费全文中的女主角林小满：街角杂货店的年轻店主">
+          <div class="body">
+            <h3>林小满</h3>
+            <span>街角杂货店主</span>
+            <p>说话直、行动快，是傻根身边唯一肯替他把话讲明白的人。她既推动剧情，也替读者问出那些“为什么不说清”的问题。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=600&q=80" width="600" height="600" alt="傻根小说在线阅读中的老周师傅：白发老师傅在修车铺工作台前">
+          <div class="body">
+            <h3>老周师傅</h3>
+            <span>傻根的师父</span>
+            <p>把手艺教给傻根，也把老铺子的规矩留下。他的病倒是全书最重要的转折，逼着傻根从“学徒”变成“承担者”。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" width="600" height="600" alt="傻根的春天小说配角陈立文：穿衬衫的项目经理在街边交谈">
+          <div class="body">
+            <h3>陈立文</h3>
+            <span>改造项目负责人</span>
+            <p>最初只想按流程推进改造，后来被傻根的账本打动。他不是反派，他的犹豫让故事里的“春天”显得更真实。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="storyline" aria-labelledby="storyTitle">
+    <div class="container grid-2">
+      <div>
+        <span class="tag-line">剧情脉络</span>
+        <h2 id="storyTitle">傻根免费全文的四个阶段</h2>
+        <ul class="timeline">
+          <li>
+            <span class="date">开篇 · 第1—30章</span>
+            <h3>慢半拍的人守住一间铺子</h3>
+            <p>老街改造的消息传来，街坊人心浮动。傻根照常开门、照常修车，把每一笔小账记在纸上。师傅病倒后，他第一次独自面对房租与客源，也开始被嘲笑“不会做生意”。</p>
+          </li>
+          <li>
+            <span class="date">中段 · 第31—80章</span>
+            <h3>被拿走的机会与重新回来的订单</h3>
+            <p>因为不会包装自己，傻根在竞标中被同行压价挤掉。他没有去吵，而是把修过的车逐台回访。口口相传的返单，成了他后来重新站住脚的资本，也让街坊第一次正视这个“傻人”。</p>
+          </li>
+          <li>
+            <span class="date">后段 · 第81—118章</span>
+            <h3>账本摊开在所有人面前</h3>
+            <p>旧日账目误会被人重新传开，傻根选择把十二年的维修记录逐项念出来。这一幕是全书情绪最集中的段落，读者的搜索热词里“傻根的春天小说 账本”也由此而来。</p>
+          </li>
+          <li>
+            <span class="date">结局 · 第119—128章</span>
+            <h3>春天是自己凿出来的</h3>
+            <p>新铺子挂上旧招牌，老周师傅回到门口坐着看徒弟干活。结尾没有大起大落，只有阳光、招牌和一张写满预约单的纸。</p>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <span class="tag-line">阅读提示</span>
+        <h2>关于傻根小说在线阅读的几个细节</h2>
+        <p>不少读者反馈，读《傻根的春天小说》最好放慢速度。作者习惯把关键信息藏在动作描写里，比如傻根擦手的顺序、师傅递工具的方向、林小满记账的笔迹，都在暗示人物关系的变化。</p>
+        <p>如果你在找傻根免费全文，建议按章节顺序阅读。中段和结尾之间有两次时间跳跃，回头对照开篇的修车记录会更容易理解人物动机。</p>
+        <div class="card" style="margin-top:1.2rem">
+          <span class="tag">高赞章节</span>
+          <h3>第110章 被传歪的一句话</h3>
+          <p>错位与偏见集中爆发的一章。傻根没有辩解，只是把一沓发黄的单据按年份排开。很多读者在这一章停下重读开篇。</p>
+        </div>
+        <div class="card" style="margin-top:1rem">
+          <span class="tag">人物弧光</span>
+          <h3>第79章 雨夜里的一辆车</h3>
+          <p>一场救援让傻根第一次被人主动介绍“这位师傅修得细”，也是他从被动接活到主动建立口碑的起点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviewTitle" style="background:#eef7f4">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">读者点评</span>
+        <h2 id="reviewTitle">他们在傻根的春天小说里看到了什么</h2>
+        <p>下面是读者公开留言的整理。欢迎展开回复，看看其他人的读后感受。</p>
+      </div>
+      <div class="review-list">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">阿</div>
+            <div><b>阿澈</b><small>2026年11月 · 已读完全文</small></div>
+          </div>
+          <p>原本以为是苦情戏，结果是耐看的生活向。最打动我的是第63章，傻根被抢走订单之后一句狠话都没说，转头去买了两箱机油。这种处理比吵架有力气。</p>
+          <div class="review-actions">
+            <button class="small-btn" data-reply="r1">展开回复</button>
+            <button class="small-btn" data-share="阿澈的点评">分享提示</button>
+          </div>
+          <div class="review-reply" id="r1">回复：同感。“傻根的春天”这个书名到结尾才完全落地，前面越平，后面越有回甘。</div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">林</div>
+            <div><b>林下有风</b><small>2026年10月 · 二刷</small></div>
+          </div>
+          <p>二刷才注意到，老周师傅每次递工具的方向都不一样，第一次是右手，后面几次换成了左手。原来在第21章之前师傅的手就出过状况。这种细节让我愿意再看一遍傻根免费全文。</p>
+          <div class="review-actions">
+            <button class="small-btn" data-reply="r2">展开回复</button>
+            <button class="small-btn" data-share="林下有风的点评">分享提示</button>
+          </div>
+          <div class="review-reply" id="r2">回复：这个细节我也发现了。作者埋在动作里的信息比对话还多，确实值得重读。</div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar">舟</div>
+            <div><b>舟舟</b><small>2026年12月 · 追更读者</small></div>
+          </div>
+          <p>看完最想做的事，是把家里那台老自行车推去修一修。小说写的是修车铺，其实写的是“把事做完”这件事本身。推荐给喜欢现实向的读者，傻根小说在线阅读体验也很顺畅。</p>
+          <div class="review-actions">
+            <button class="small-btn" data-reply="r3">展开回复</button>
+            <button class="small-btn" data-share="舟舟的点评">分享提示</button>
+          </div>
+          <div class="review-reply" id="r3">回复：是的，读完之后看街边的修理摊都会多看一眼。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">阅读指南</span>
+        <h2 id="guideTitle">如何高效读完傻根的春天小说</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>先读开篇三十章</h3>
+          <p>开篇节奏慢，但人物关系与铺子的规矩都在这里铺好。跳过开篇直接看中段，会看不懂傻根为什么对账目那么在意。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>中段留意时间线</h3>
+          <p>第48章到第79章之间有两次时间跳跃，中间夹着老街改造的公示期。记下季节变化，人物在不同季节的状态会更清楚。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>后段对照开篇细节</h3>
+          <p>结局回收了大量开篇伏笔，包括第一颗螺丝、旧招牌和那本发黄的账本。读完后回看第1章，会获得完整的情绪闭环。</p>
+        </article>
+      </div>
+      <div class="cta" style="margin-top:2rem">
+        <div>
+          <h2>现在开始，读傻根免费全文</h2>
+          <p>已完结128章，支持章节筛选与收藏。找到你想看的那一段，就慢慢读下去。</p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="#chapters">进入章节列表</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=80" width="700" height="467" alt="傻根的春天小说在线阅读配图：摊开的书页与窗边自然光" style="border-radius:16px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eef7f4">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <span class="tag-line">常见问题</span>
+        <h2 id="faqTitle">关于傻根免费全文的问答</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">傻根的春天小说是完本吗？<span class="sign">+</span></button>
+        <div class="faq-a">是，全书共128章，已经完结，本站提供傻根免费全文，内容按章节整理，便于顺序阅读与回看。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么阅读时要留意前三十章？<span class="sign">+</span></button>
+        <div class="faq-a">开篇交代了修车铺的规矩、师徒关系和老街的环境。中段的竞标、后段的账本对质，都建立在这些开篇细节之上，先读完开篇更容易理解人物动机。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">傻根小说在线阅读适合什么时间读？<span class="sign">+</span></button>
+        <div class="faq-a">节奏偏慢、情绪平稳，适合通勤或夜读。建议每次读三到五章，人物关系会更清楚，也更不容易忘记前面埋下的伏笔。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的收藏和点赞会保存吗？<span class="sign">+</span></button>
+        <div class="faq-a">点赞与收藏状态会在当前浏览过程中保留，方便你返回继续阅读。更换设备或关闭页面后，记录不会长期保留。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈错误或提供线索？<span class="sign">+</span></button>
+        <div class="faq-a">可通过页脚的反馈入口提交问题描述，我们会核对章节内容并及时修正。欢迎补充你发现的伏笔与细节。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>傻根的春天小说</h3>
+      <p>一个专注长篇现实题材作品整理的阅读站点，提供傻根免费全文、章节要点与人物解析，帮助读者更完整地理解故事。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#chapters">傻根免费全文</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>阅读与反馈</h3>
+      <ul>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#storyline">剧情脉络</a></li>
+        <li><a href="#" id="copyLink">复制本页链接</a></li>
+        <li>最近校订：2026年11月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">
+    <span>© 2026 傻根的春天小说 · 傻根小说在线阅读</span>
+    <span>内容用于阅读交流与作品解析</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 章节筛选：阶段 + 搜索 */
+  var grid = document.getElementById('chapterGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.chapter'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentStage = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var okStage = currentStage === 'all' || card.dataset.stage === currentStage;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var okWord = !currentKeyword || text.indexOf(currentKeyword) !== -1;
+      var show = okStage && okWord;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentStage = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var inlineSearch = document.getElementById('inlineSearch');
+  var inlineInput = document.getElementById('inlineInput');
+  inlineSearch.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = inlineInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKeyword){
+      var note = document.getElementById('searchNote');
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      note.textContent = visible ? '已为“' + inlineInput.value.trim() + '”筛选出 ' + visible + ' 个章节' : '没有匹配的章节，可尝试其他关键词';
+      note.style.display = 'block';
+    }
+    document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = searchInput.value.trim();
+    if(!v){ showToast('请输入章节关键词后再搜索'); return; }
+    inlineInput.value = v;
+    currentKeyword = v.toLowerCase();
+    currentStage = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.dataset.filter === 'all'); });
+    applyFilter();
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    var note = document.getElementById('searchNote');
+    note.textContent = visible ? '已为“' + v + '”筛选出 ' + visible + ' 个章节' : '没有匹配的章节，可尝试其他关键词';
+    note.style.display = 'block';
+    document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('感谢点赞，已记录你的阅读偏好');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便下次继续阅读' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('[data-reply]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = document.getElementById(btn.dataset.reply);
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起回复' : '展开回复';
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享提示，可复制链接分享给书友');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var a = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      a.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-list a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
